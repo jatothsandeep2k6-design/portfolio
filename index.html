@@ -6,27 +6,30 @@
 <title>Jatoth Sandeep | Software & Python Developer</title>
 <meta name="description" content="Portfolio of Jatoth Sandeep, B.Tech CSE (AI & ML) student: projects, skills, internships and resume.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="brand" href="#home">Jatoth Sandeep</a>
+  <a class="brand" href="#home"><img src="image/profile-crop.jpg" alt="">Jatoth Sandeep</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><a class="resume" href="Resume/RESUME.pdf" download="Jatoth_Sandeep_Resume.pdf">Resume ↗</a>
   </nav>
 </header>
 <main id="main">
 <section id="home" class="hero">
   <div>
-    <h1>Jatoth Sandeep</h1>
-    <p class="roles">Software Developer | Python Developer | AI/ML Enthusiast</p>
-    <p>I’m a B.Tech CSE (AI &amp; ML) student building full-stack applications and machine learning projects.</p>
-    <p><a class="btn gold" href="#projects">View projects</a> <a class="btn" href="Resume/RESUME.pdf" download="Jatoth_Sandeep_Resume.pdf">Download resume</a></p>
+    <p class="pill">B.Tech CSE (AI &amp; ML) · Class of 2027</p>
+    <h1>Building Full-Stack Apps <em>&amp; Machine Learning Projects</em></h1>
+    <p class="lead">I’m Jatoth Sandeep. Software Developer | Python Developer | AI/ML Enthusiast.</p>
+    <p><a class="btn gold" href="#projects">Explore projects →</a> <a class="btn" href="Resume/RESUME.pdf" download="Jatoth_Sandeep_Resume.pdf">Download resume (PDF)</a></p>
   </div>
-  <img src="image/profile-crop.jpg" width="470" height="470" alt="Portrait of Jatoth Sandeep">
+  <div class="orbit">
+    <img src="image/profile-crop.jpg" width="470" height="470" alt="Portrait of Jatoth Sandeep">
+    <ul aria-label="Main technologies"><li style="--x:22%;--y:8%;--d:-0.0s">Python</li><li style="--x:80%;--y:18%;--d:-1.3s">React</li><li style="--x:92%;--y:55%;--d:-2.6s">Node.js</li><li style="--x:72%;--y:90%;--d:-3.9000000000000004s">Scikit-learn</li><li style="--x:20%;--y:86%;--d:-5.2s">Firebase</li><li style="--x:8%;--y:45%;--d:-6.5s">Power BI</li></ul>
+  </div>
 </section>
 
 <section id="about"><h2>About</h2>
@@ -34,20 +37,20 @@
 </section>
 
 <section id="skills"><h2>Technical skills</h2>
-  <dl class="rows">
-    <div><dt>Programming</dt><dd>Python, C, JavaScript, TypeScript</dd></div>
-    <div><dt>Frontend</dt><dd>HTML5, CSS3, React, React Native</dd></div>
-    <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd></div>
-    <div><dt>AI/ML</dt><dd>Machine Learning, Deep Learning, Scikit-learn</dd></div>
-    <div><dt>Data</dt><dd>Pandas, Data Preprocessing, Feature Engineering, EDA</dd></div>
-    <div><dt>Database</dt><dd>SQL, Firebase</dd></div>
-    <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Power BI, Streamlit, Kaggle</dd></div>
-  </dl>
+  <div>
+    <div class="group"><h3>Programming</h3><ul class="chips"><li>Python</li><li>C</li><li>JavaScript</li><li>TypeScript</li></ul></div>
+    <div class="group"><h3>Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>React</li><li>React Native</li></ul></div>
+    <div class="group"><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul></div>
+    <div class="group"><h3>AI/ML</h3><ul class="chips"><li>Machine Learning</li><li>Deep Learning</li><li>Scikit-learn</li></ul></div>
+    <div class="group"><h3>Data</h3><ul class="chips"><li>Pandas</li><li>Data Preprocessing</li><li>Feature Engineering</li><li>EDA</li></ul></div>
+    <div class="group"><h3>Database</h3><ul class="chips"><li>SQL</li><li>Firebase</li></ul></div>
+    <div class="group"><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Power BI</li><li>Streamlit</li><li>Kaggle</li></ul></div>
+  </div>
 </section>
 
 <section id="experience"><h2>Internship experience</h2>
   <p><strong>NoviTech R&amp;D Private Limited</strong>, May–June 2026</p>
-  <div class="rows">
+  <div class="timeline">
     <div><h3>Artificial Intelligence Intern (1 month)</h3><p>Worked on AI concepts, machine learning workflows and neural network fundamentals. Gained hands-on experience in AI model development and deployment.</p></div>
     <div><h3>Data Analytics Intern (1 month)</h3><p>Worked on data preprocessing, exploratory data analysis and visualization on real datasets.</p></div>
     <div><h3>Power BI Intern (21 days)</h3><p>Created interactive dashboards and business intelligence reports using Power BI and DAX.</p></div>
@@ -55,6 +58,7 @@
 </section>
 
 <section id="projects"><h2>Projects</h2>
+  <div class="grid">
   <article class="card">
     <h3>CampusKart: Campus Delivery Application</h3><p class="status">Solo MVP</p>
     <p>A campus delivery MVP with a mobile application, backend APIs and an admin dashboard. It has four user roles, Razorpay test-mode payments, server-side price calculation and role-based OTP access controls.</p>
@@ -71,6 +75,7 @@
     <p>Predicts stroke risk from patient health data using Decision Tree and Random Forest models, covering preprocessing, feature engineering, training and evaluation.</p>
     <ul class="tags"><li>Python</li><li>Pandas</li><li>Scikit-learn</li></ul>
   </article>
+  </div>
 </section>
 
 <section id="education"><h2>Education</h2>
@@ -87,14 +92,16 @@
   </div>
 </section>
 
-<section id="contact"><h2>Contact</h2>
+<section id="contact"><h2>Let’s work together</h2>
   <p>I’m looking for entry-level software development and AI/ML roles.</p>
-  <p><a href="mailto:jatothsandeep2k6@gmail.com">jatothsandeep2k6@gmail.com</a><br>
-  <a href="https://www.linkedin.com/in/jatoth-sandeep">LinkedIn</a><br>
-  <a href="https://github.com/jatothsandeep2k6-design">GitHub</a></p>
+  <div class="grid three">
+    <a class="card" href="mailto:jatothsandeep2k6@gmail.com"><small>Email</small><strong>jatothsandeep2k6@gmail.com</strong></a>
+    <a class="card" href="https://www.linkedin.com/in/jatoth-sandeep"><small>LinkedIn</small><strong>in/jatoth-sandeep</strong></a>
+    <a class="card" href="https://github.com/jatothsandeep2k6-design"><small>GitHub</small><strong>jatothsandeep2k6-design</strong></a>
+  </div>
 </section>
 </main>
-<footer>© 2026 Jatoth Sandeep</footer>
+<footer>© 2026 Jatoth Sandeep · <a href="#home">Back to top ↑</a></footer>
 <script src="script.js"></script>
 </body>
 </html>
